@@ -1,0 +1,18 @@
+# React
+frontend/node_modules/
+frontend/build/
+
+# Python / Django
+__pycache__/
+*.py[cod]
+
+# Medii virtuale
+venv/
+env/
+.venv/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db

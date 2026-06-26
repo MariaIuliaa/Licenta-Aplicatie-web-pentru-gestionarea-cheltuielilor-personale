@@ -1,0 +1,386 @@
+.editPage {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 165px 24px 56px;
+    box-sizing: border-box;
+}
+
+.editIntro {
+    max-width: 780px;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+.editIntro h1 {
+    margin: 0 0 14px;
+    font-size: 2.6rem;
+    line-height: 1.15;
+    color: #24344d;
+    font-weight: 800;
+}
+
+.editIntro p {
+    margin: 0;
+    font-size: 1.08rem;
+    line-height: 1.8;
+    color: #5d7087;
+}
+
+.searchSection {
+    margin-bottom: 22px;
+}
+
+.searchBar {
+    margin: 0 auto;
+    padding: 14px 20px;
+    border: 1px solid rgba(124, 77, 255, 0.12);
+    border-radius: 18px;
+    font-size: 1rem;
+    width: 100%;
+    max-width: 620px;
+    background: rgba(255, 255, 255, 0.88);
+    box-shadow: 0 10px 24px rgba(36, 52, 77, 0.08);
+    font-style: italic;
+    text-align: center;
+    display: block;
+    color: #24344d;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.searchBar:focus {
+    border-color: rgba(124, 77, 255, 0.35);
+    box-shadow: 0 0 0 4px rgba(124, 77, 255, 0.08);
+}
+
+.monthScroll {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 18px 0 26px;
+    width: 100%;
+}
+
+.monthContainerWrapper {
+    max-width: 760px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding: 4px;
+    margin: 0 auto;
+}
+
+.monthContainerWrapper::-webkit-scrollbar {
+    display: none;
+}
+
+.monthContainer {
+    display: flex;
+    gap: 12px;
+    width: max-content;
+    padding: 2px;
+}
+
+.monthButton {
+    padding: 10px 16px;
+    background: rgba(255, 255, 255, 0.82);
+    color: #24344d;
+    border: 1px solid rgba(124, 77, 255, 0.08);
+    border-radius: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(36, 52, 77, 0.06);
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.monthButton:hover {
+    transform: translateY(-1px);
+    border-color: rgba(124, 77, 255, 0.2);
+    color: #7c4dff;
+}
+
+.activeMonth {
+    background: #8c52ff;
+    color: white;
+    border-color: transparent;
+    box-shadow: 0 10px 24px rgba(124, 77, 255, 0.22);
+}
+
+.expenseList {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin-top: 12px;
+}
+
+.expenseCard {
+    background: rgba(255, 255, 255, 0.84);
+    border: 1px solid rgba(255, 255, 255, 0.78);
+    border-radius: 24px;
+    padding: 22px 24px;
+    box-shadow: 0 16px 36px rgba(36, 52, 77, 0.08);
+    width: 100%;
+    max-width: 760px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.expenseCard:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 40px rgba(36, 52, 77, 0.1);
+}
+
+.expenseInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    min-width: 0;
+}
+
+.expenseCategory {
+    font-weight: 800;
+    font-size: 1.45rem;
+    color: #24344d;
+    line-height: 1.2;
+}
+
+.expenseMeta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.expenseDate {
+    color: #7a8ca2;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.paymentMethod {
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: rgba(140, 82, 255, 0.08);
+    color: #7c4dff;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.expenseDescription {
+    color: #5f7288;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    max-width: 420px;
+    word-break: break-word;
+}
+
+.expenseActions {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: flex-end;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.expenseAmount {
+    font-weight: 800;
+    color: #1f2340;
+    font-size: 1.5rem;
+    text-align: right;
+}
+
+.actionButtons {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+}
+
+.editButton,
+.deleteButton {
+    padding: 10px 16px;
+    font-weight: 700;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    color: white;
+    min-width: 88px;
+    box-shadow: none;
+}
+
+.editButton {
+    background: #3b9ca4;
+}
+
+.editButton:hover {
+    background: #338f96;
+    box-shadow: none;
+}
+
+.deleteButton {
+    background: #b93f3f;
+}
+
+.deleteButton:hover {
+    background: #a63b3b;
+    box-shadow: none;
+}
+
+.emptyState {
+    width: 100%;
+    max-width: 760px;
+    text-align: center;
+    padding: 34px 20px;
+    color: #6c7f95;
+    background: rgba(255, 255, 255, 0.72);
+    border-radius: 24px;
+    border: 1px dashed rgba(140, 82, 255, 0.2);
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(30, 41, 59, 0.34);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1200;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.modalContent {
+    background: rgba(255, 255, 255, 0.96);
+    padding: 56px 24px 24px;
+    border-radius: 24px;
+    width: 100%;
+    max-width: 440px;
+    box-shadow: 0 22px 50px rgba(36, 52, 77, 0.16);
+    position: relative;
+    box-sizing: border-box;
+}
+
+.modalContent h3 {
+    margin-top: 0;
+    margin-bottom: 18px;
+    text-align: center;
+    color: #24344d;
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+.close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    cursor: pointer;
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #444;
+    background: none;
+    border: none;
+    outline: none;
+    z-index: 10;
+}
+
+.close:hover {
+    color: #e53935;
+}
+
+.modalContent form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.modalContent input[type="text"],
+.modalContent input[type="number"],
+.modalContent input[type="date"],
+.modalContent select {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 14px;
+    border: 1px solid #dbe5f0;
+    font-size: 1rem;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    color: #24344d;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.modalContent input[type="text"]:focus,
+.modalContent input[type="number"]:focus,
+.modalContent input[type="date"]:focus,
+.modalContent select:focus {
+    border-color: #8c52ff;
+    box-shadow: 0 0 0 4px rgba(140, 82, 255, 0.08);
+}
+
+.modalContent button[type="submit"] {
+    padding: 12px;
+    border: none;
+    border-radius: 14px;
+    background: #8c52ff;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    width: 70%;
+    font-size: 0.98rem;
+    box-shadow: 0 8px 18px rgba(124, 77, 255, 0.2);
+    display: block;
+    margin: 8px auto 0 auto;
+}
+
+.modalContent button[type="submit"]:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 12px 20px rgba(124, 77, 255, 0.24);
+}
+
+@media (max-width: 768px) {
+    .editPage {
+        padding: 145px 16px 36px;
+    }
+
+    .editIntro h1 {
+        font-size: 2.2rem;
+    }
+
+    .expenseCard {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+        gap: 16px;
+    }
+
+    .expenseActions {
+        width: 100%;
+        align-items: flex-start;
+    }
+
+    .actionButtons {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .editButton,
+    .deleteButton {
+        flex: 1;
+    }
+
+    .searchBar {
+        max-width: 100%;
+    }
+
+    .monthContainerWrapper {
+        max-width: 100%;
+    }
+}

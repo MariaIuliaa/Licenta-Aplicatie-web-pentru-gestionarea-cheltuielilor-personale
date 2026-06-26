@@ -1,0 +1,252 @@
+.statsPage {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 165px 24px 56px;
+    box-sizing: border-box;
+}
+
+.statsIntro {
+    max-width: 800px;
+    margin: 0 auto 34px;
+    text-align: center;
+}
+
+
+.statsIntro h1 {
+    margin: 0 0 14px;
+    font-size: 2.6rem;
+    line-height: 1.15;
+    color: #24344d;
+    font-weight: 800;
+}
+
+.statsIntro p {
+    margin: 0;
+    font-size: 1.08rem;
+    line-height: 1.8;
+    color: #5d7087;
+}
+
+.summaryGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 32px;
+}
+
+.summaryCard {
+    background: rgba(255, 255, 255, 0.84);
+    border: 1px solid rgba(255, 255, 255, 0.78);
+    border-radius: 24px;
+    box-shadow: 0 16px 36px rgba(36, 52, 77, 0.08);
+    padding: 22px;
+}
+
+.summaryLabel {
+    display: block;
+    font-size: 0.92rem;
+    color: #70839a;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.summaryValue {
+    display: block;
+    font-size: 1.45rem;
+    color: #24344d;
+    font-weight: 800;
+    margin-bottom: 10px;
+    line-height: 1.3;
+}
+
+.summaryText {
+    margin: 0;
+    color: #667a91;
+    line-height: 1.65;
+    font-size: 0.94rem;
+}
+
+.monthSection {
+    margin-bottom: 28px;
+}
+
+.monthScroll {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 0 auto;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.monthContainerWrapper {
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    max-width: 1000px;
+    width: 100%;
+}
+
+.monthContainerWrapper::-webkit-scrollbar {
+    display: none;
+}
+
+.scrollButton {
+    display: none;
+}
+
+.monthContainer {
+    display: flex;
+    gap: 12px;
+    padding: 6px;
+    width: max-content;
+}
+
+.monthButton {
+    padding: 10px 16px;
+    background: rgba(255, 255, 255, 0.82);
+    color: #24344d;
+    border: 1px solid rgba(124, 77, 255, 0.08);
+    border-radius: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(36, 52, 77, 0.06);
+    transition: all 0.2s ease;
+    text-transform: capitalize;
+    white-space: nowrap;
+}
+
+.monthButton:hover {
+    transform: translateY(-1px);
+    border-color: rgba(124, 77, 255, 0.2);
+    color: #7c4dff;
+}
+
+.monthButton:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(124, 77, 255, 0.12);
+}
+
+.activeMonth {
+    background: #8c52ff;
+    color: white;
+    border-color: transparent;
+    box-shadow: 0 10px 24px rgba(124, 77, 255, 0.22);
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    align-items: stretch;
+}
+
+.chartCard {
+    background: rgba(255, 255, 255, 0.84);
+    border: 1px solid rgba(255, 255, 255, 0.78);
+    border-radius: 28px;
+    box-shadow: 0 18px 40px rgba(36, 52, 77, 0.08);
+    padding: 24px;
+    min-height: 560px;
+    display: flex;
+    flex-direction: column;
+}
+
+.chartHeader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.chartHeader h3 {
+    margin: 0 0 8px;
+    color: #24344d;
+    font-size: 1.35rem;
+    font-weight: 800;
+}
+
+.chartHeader span {
+    color: #70839a;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.chartWrapper {
+    flex: 1;
+    width: 100%;
+    min-height: 420px;
+    max-width: 500px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.chartContainer {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.intervalButtons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.intervalButtons button {
+    padding: 8px 16px;
+    border: none;
+    background-color: #1fa9a9;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.intervalButtons button:hover {
+    background-color: #36A2EB;
+}
+
+@media (max-width: 1100px) {
+    .summaryGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .columns {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .statsPage {
+        padding: 145px 16px 36px;
+    }
+
+    .statsIntro h1 {
+        font-size: 2.2rem;
+    }
+
+    .summaryGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .chartCard {
+        min-height: 480px;
+        padding: 20px 16px;
+        border-radius: 24px;
+    }
+
+    .chartWrapper {
+        min-height: 340px;
+    }
+
+    .monthButton {
+        font-size: 0.95rem;
+        padding: 9px 14px;
+    }
+}

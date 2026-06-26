@@ -1,0 +1,428 @@
+.dashboard {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 165px 24px 56px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.dashboardIntro {
+    max-width: 760px;
+    margin: 0 auto 34px;
+    text-align: center;
+}
+
+.dashboardBadge {
+    display: inline-block;
+    padding: 8px 16px;
+    background: rgba(140, 82, 255, 0.12);
+    color: #7c4dff;
+    border: 1px solid rgba(140, 82, 255, 0.18);
+    border-radius: 999px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.dashboardIntro h1 {
+    margin: 0 0 14px;
+    font-size: 2.6rem;
+    line-height: 1.15;
+    color: #24344d;
+    font-weight: 800;
+}
+
+.dashboardIntro p {
+    margin: 0;
+    font-size: 1.08rem;
+    line-height: 1.8;
+    color: #5d7087;
+}
+
+.topSection {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 28px;
+    align-items: stretch;
+    margin-bottom: 26px;
+}
+
+.cardWrapper {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.balanceCard {
+    background: #8c52ff;
+    color: white;
+    padding: 32px;
+    border-radius: 28px;
+    box-shadow: 0 22px 45px rgba(69, 86, 122, 0.16);
+    width: 100%;
+    min-height: 230px;
+    position: relative;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+
+
+.cardTitle,
+.cardAmount,
+.cardMonth {
+    position: relative;
+    z-index: 1;
+}
+
+.cardTitle {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 700;
+    opacity: 0.96;
+}
+
+.cardAmount {
+    margin: 20px 0 8px;
+    font-size: 2.5rem;
+    line-height: 1.1;
+    font-weight: 800;
+}
+
+.cardMonth {
+    margin: 0;
+    font-size: 0.96rem;
+    opacity: 0.94;
+}
+
+.negativeCard {
+    background: #e05273;
+}
+
+.statsGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.infoCard {
+    background: rgba(255, 255, 255, 0.84);
+    border: 1px solid rgba(255, 255, 255, 0.78);
+    border-radius: 24px;
+    box-shadow: 0 16px 36px rgba(36, 52, 77, 0.08);
+    padding: 24px;
+    text-align: left;
+}
+
+.infoLabel {
+    display: block;
+    font-size: 0.96rem;
+    color: #70839a;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.infoValue {
+    display: block;
+    font-size: 1.85rem;
+    color: #24344d;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.infoText {
+    margin: 0;
+    color: #667a91;
+    line-height: 1.7;
+    font-size: 0.96rem;
+}
+
+.negativeValue {
+    color: #df5578;
+}
+
+.actionsRow {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 34px;
+}
+
+.dashboardButton {
+    padding: 13px 24px;
+    font-weight: 700;
+    border: none;
+    border-radius: 18px;
+    cursor: pointer;
+    background: #8c52ff;
+    color: white;
+    font-size: 0.98rem;
+    box-shadow: 0 10px 24px rgba(124, 77, 255, 0.2);
+    transition: transform 0.2s ease, box-shadow 0.25s ease;
+}
+
+.dashboardButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(124, 77, 255, 0.28);
+}
+
+.secondaryAction {
+    background: rgba(255, 255, 255, 0.82);
+    color: #32465c;
+    border: 1px solid rgba(124, 77, 255, 0.14);
+    box-shadow: 0 10px 22px rgba(36, 52, 77, 0.08);
+}
+
+.secondaryAction:hover {
+    color: #7c4dff;
+    border-color: rgba(124, 77, 255, 0.3);
+    box-shadow: 0 14px 26px rgba(36, 52, 77, 0.12);
+}
+
+.expensePreview {
+    margin-top: 10px;
+    background: rgba(255, 255, 255, 0.84);
+    border: 1px solid rgba(255, 255, 255, 0.78);
+    border-radius: 28px;
+    box-shadow: 0 18px 40px rgba(36, 52, 77, 0.08);
+    padding: 26px 22px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 620px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+}
+
+.expensePreview::before {
+    content: 'Ultimele cheltuieli';
+    display: block;
+    width: 100%;
+    text-align: left;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #24344d;
+    margin-bottom: 18px;
+}
+
+.expenseCard {
+    background: #f8fbff;
+    border: 1px solid rgba(215, 225, 239, 0.9);
+    padding: 16px 18px;
+    margin-bottom: 12px;
+    border-radius: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    font-size: 0.96rem;
+    box-sizing: border-box;
+}
+
+
+
+.categoryDate {
+    text-align: left;
+}
+
+.category {
+    font-weight: 700;
+    color: #24344d;
+    margin: 0 0 4px 0;
+    font-size: 1rem;
+}
+
+.date {
+    color: #75869b;
+    margin: 0;
+    font-size: 0.92rem;
+}
+
+.amount {
+    font-weight: 700;
+    color: #24344d;
+    font-size: 1.05rem;
+    margin: 0;
+}
+
+.emptyState {
+    width: 100%;
+    text-align: center;
+    padding: 26px 16px;
+    color: #6c7f95;
+    background: rgba(140, 82, 255, 0.04);
+    border-radius: 18px;
+    border: 1px dashed rgba(140, 82, 255, 0.2);
+}
+
+.button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #8c52ff;
+    color: white;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 700;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 220px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 10px 24px rgba(124, 77, 255, 0.22);
+    transition: transform 0.2s ease, box-shadow 0.25s ease;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(124, 77, 255, 0.28);
+}
+
+.dashboardModalOverlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(30, 41, 59, 0.32);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1200;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.dashboardModalContent {
+    background: rgba(255, 255, 255, 0.96);
+    padding: 28px 24px 24px;
+    border-radius: 24px;
+    width: 100%;
+    max-width: 460px;
+    box-shadow: 0 22px 50px rgba(36, 52, 77, 0.16);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    z-index: 1201;
+    align-items: center;
+    animation: fadeIn 0.24s ease;
+    box-sizing: border-box;
+}
+
+.dashboardModalContent h2 {
+    margin: 6px 0 14px 0;
+    color: #24344d;
+    font-size: 1.5rem;
+}
+
+.dashboardModalContent p {
+    color: #5f7288;
+    margin-top: 0;
+    text-align: center;
+}
+
+.dashboardModalContent input,
+.dashboardModalContent select {
+    width: 100%;
+    padding: 13px 14px;
+    margin-top: 12px;
+    border: 1px solid #dbe5f0;
+    border-radius: 16px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    color: #24344d;
+    background: #fbfdff;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboardModalContent input:focus,
+.dashboardModalContent select:focus {
+    border-color: #8c52ff;
+    box-shadow: 0 0 0 4px rgba(140, 82, 255, 0.08);
+}
+
+.closeButton {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    cursor: pointer;
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #5c6b7c;
+    background: none;
+    border: none;
+    outline: none;
+    z-index: 10;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.closeButton:hover {
+    color: #e05273;
+    transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@media (max-width: 992px) {
+    .topSection {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboardIntro h1 {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard {
+        padding: 145px 16px 36px;
+    }
+
+    .balanceCard {
+        min-height: 205px;
+        padding: 22px;
+    }
+
+    .cardAmount {
+        font-size: 2rem;
+    }
+
+    .actionsRow {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .dashboardButton {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .expensePreview {
+        max-width: 100%;
+        padding: 22px 16px 14px;
+    }
+
+    .expenseCard {
+        padding: 14px 14px;
+        gap: 12px;
+    }
+
+    .infoCard {
+        padding: 20px;
+    }
+}

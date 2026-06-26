@@ -1,0 +1,169 @@
+.accountPage {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 165px 24px 56px;
+    box-sizing: border-box;
+}
+
+.accountIntro {
+    max-width: 760px;
+    margin: 0 auto 34px;
+    text-align: center;
+}
+
+
+.accountIntro h1 {
+    margin: 0 0 14px;
+    font-size: 2.6rem;
+    line-height: 1.15;
+    color: #24344d;
+    font-weight: 800;
+}
+
+.accountIntro p {
+    margin: 0;
+    font-size: 1.08rem;
+    line-height: 1.8;
+    color: #5d7087;
+}
+
+.accountLayout {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 28px;
+    align-items: stretch;
+}
+
+.profileCard,
+.detailsCard {
+    background: rgba(255, 255, 255, 0.84);
+    border: 1px solid rgba(255, 255, 255, 0.78);
+    border-radius: 28px;
+    box-shadow: none;
+    padding: 30px;
+}
+
+.profileCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatar {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #8c52ff;
+    color: white;
+    font-size: 2rem;
+    font-weight: 800;
+    box-shadow: none;
+    margin-bottom: 20px;
+}
+
+.profileName {
+    margin: 0 0 8px;
+    color: #24344d;
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-align: center;
+}
+
+.profileUsername {
+    margin: 0 0 22px;
+    color: #6c7f95;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.statusBox {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    border-radius: 16px;
+    background: rgba(116, 227, 255, 0.12);
+    border: 1px solid rgba(116, 227, 255, 0.25);
+    color: #2f5568;
+    font-weight: 600;
+}
+
+.statusDot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #30c48d;
+}
+
+.detailsCard h3 {
+    margin: 0 0 22px;
+    color: #24344d;
+    font-size: 1.35rem;
+    font-weight: 800;
+}
+
+.detailsGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.detailItem {
+    padding: 20px;
+    border-radius: 20px;
+    background: #f8fbff;
+    border: 1px solid rgba(215, 225, 239, 0.9);
+}
+
+.detailLabel {
+    display: block;
+    font-size: 0.92rem;
+    color: #70839a;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.detailValue {
+    display: block;
+    color: #24344d;
+    font-size: 1.05rem;
+    line-height: 1.5;
+    font-weight: 700;
+    word-break: break-word;
+}
+
+@media (max-width: 992px) {
+    .accountLayout {
+        grid-template-columns: 1fr;
+    }
+
+    .accountIntro h1 {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .accountPage {
+        padding: 145px 16px 36px;
+    }
+
+    .profileCard,
+    .detailsCard {
+        padding: 22px;
+        border-radius: 24px;
+    }
+
+    .detailsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .avatar {
+        width: 82px;
+        height: 82px;
+        font-size: 1.7rem;
+    }
+}
