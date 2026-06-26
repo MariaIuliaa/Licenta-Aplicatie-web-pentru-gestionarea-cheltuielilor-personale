@@ -13,10 +13,6 @@ function Home() {
             <section className="hero-section">
                 <div className="hero-text">
                     <h1>Controlează-ți bugetul într-un mod modern și eficient</h1>
-                    <p>
-                        Urmărește cheltuielile, setează un buget lunar, gestionează economiile
-                        și construiește obiective financiare într-o aplicație clară și ușor de folosit.
-                    </p>
 
                     {!isAuthenticated ? (
                         <div className="hero-buttons">

@@ -137,25 +137,21 @@ function ExpenseStats() {
                 <div className={styles.summaryCard}>
                     <span className={styles.summaryLabel}>Luna selectată</span>
                     <strong className={styles.summaryValue}>{currentMonthLabel}</strong>
-                    <p className={styles.summaryText}>Vizualizare activă pentru analiza lunară.</p>
                 </div>
 
                 <div className={styles.summaryCard}>
                     <span className={styles.summaryLabel}>Total luna selectată</span>
                     <strong className={styles.summaryValue}>{monthlyTotal.toFixed(2)} lei</strong>
-                    <p className={styles.summaryText}>Valoarea totală a cheltuielilor din luna aleasă.</p>
                 </div>
 
                 <div className={styles.summaryCard}>
                     <span className={styles.summaryLabel}>Categorie dominantă</span>
                     <strong className={styles.summaryValue}>{topMonthlyCategory}</strong>
-                    <p className={styles.summaryText}>Categoria cu cea mai mare pondere în luna selectată.</p>
                 </div>
 
                 <div className={styles.summaryCard}>
                     <span className={styles.summaryLabel}>Total general</span>
                     <strong className={styles.summaryValue}>{overallTotal.toFixed(2)} lei</strong>
-                    <p className={styles.summaryText}>Totalul cheltuielilor înregistrate până acum.</p>
                 </div>
             </div>
 
